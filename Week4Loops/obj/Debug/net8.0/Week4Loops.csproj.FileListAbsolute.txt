@@ -1,0 +1,14 @@
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\Week4Loops.GeneratedMSBuildEditorConfig.editorconfig
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\Week4Loops.AssemblyInfoInputs.cache
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\Week4Loops.AssemblyInfo.cs
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\Week4Loops.csproj.CoreCompileInputs.cache
+D:\Microsoft\projects\Week4Loops\Week4Loops\bin\Debug\net8.0\Week4Loops.exe
+D:\Microsoft\projects\Week4Loops\Week4Loops\bin\Debug\net8.0\Week4Loops.deps.json
+D:\Microsoft\projects\Week4Loops\Week4Loops\bin\Debug\net8.0\Week4Loops.runtimeconfig.json
+D:\Microsoft\projects\Week4Loops\Week4Loops\bin\Debug\net8.0\Week4Loops.dll
+D:\Microsoft\projects\Week4Loops\Week4Loops\bin\Debug\net8.0\Week4Loops.pdb
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\Week4Loops.dll
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\refint\Week4Loops.dll
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\Week4Loops.pdb
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\Week4Loops.genruntimeconfig.cache
+D:\Microsoft\projects\Week4Loops\Week4Loops\obj\Debug\net8.0\ref\Week4Loops.dll
